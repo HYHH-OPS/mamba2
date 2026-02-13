@@ -1,0 +1,26 @@
+{
+  "checkpoint": "D:\\mamba\\outputs\\vision_bridge_vlm_final.pt",
+  "num_val": 4,
+  "samples": [
+    {
+      "idx": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\ct\\0001010518_20260123\\ct.nii.gz",
+      "question_head": "请基于胸部CT仅按以下固定模板输出，禁止输出模板外内容。\n所见：<影像学所见，含定位/大小/征象>\n结论：<1-3条结论>\n建议：<随访或检查建议>\n病理倾向：<炎性/肿瘤性/待定及理由>"
+    },
+    {
+      "idx": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\ct\\0000093642_20260124\\ct.nii.gz",
+      "question_head": "请基于胸部CT仅按以下固定模板输出，禁止输出模板外内容。\n所见：<影像学所见，含定位/大小/征象>\n结论：<1-3条结论>\n建议：<随访或检查建议>\n病理倾向：<炎性/肿瘤性/待定及理由>"
+    },
+    {
+      "idx": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\ct\\0000123444_20260124\\ct.nii.gz",
+      "question_head": "请基于胸部CT仅按以下固定模板输出，禁止输出模板外内容。\n所见：<影像学所见，含定位/大小/征象>\n结论：<1-3条结论>\n建议：<随访或检查建议>\n病理倾向：<炎性/肿瘤性/待定及理由>"
+    },
+    {
+      "idx": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\ct\\0000750090_20260124\\ct.nii.gz",
+      "question_head": "请基于胸部CT仅按以下固定模板输出，禁止输出模板外内容。\n所见：<影像学所见，含定位/大小/征象>\n结论：<1-3条结论>\n建议：<随访或检查建议>\n病理倾向：<炎性/肿瘤性/待定及理由>"
+    }
+  ]
+}
